@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#10172a"><title>Rangli Bloklar</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+<header><div><p class="eyebrow">PUZZLE O‘YINI</p><h1>Rangli <span>Bloklar</span></h1></div><button id="sound" class="small">🔊 Ovoz</button></header>
+<section class="stats"><div><small>BALL</small><b id="score">0</b></div><div><small>REKORD</small><b id="best">0</b></div><div><small>DARAJA</small><b id="level">1</b></div></section>
+<section class="game-wrap"><canvas id="board" width="300" height="600" aria-label="O‘yin maydoni"></canvas><aside><div class="nextbox"><small>KEYINGI</small><canvas id="next" width="120" height="120"></canvas></div><button id="pause">Ⅱ Pauza</button><button id="restart" class="primary">↻ Qayta</button></aside></section>
+<p id="message">Bloklarni joylashtiring va qatorlarni to‘ldiring!</p>
+<section class="controls"><button data-move="left">◀</button><button data-move="rotate">⟳</button><button data-move="right">▶</button><button data-move="down">▼</button><button data-move="drop" class="drop">TEZ TUSHIR</button></section>
+<footer>Kompyuter: ← → harakat · ↑ aylantirish · ↓ tushirish · Space tez tushirish</footer>
+</main><script src="game.js"></script>
+</body></html>
